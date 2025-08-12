@@ -1,7 +1,7 @@
 <h2 align="left">
  <abc>
   <br>Olá! 
-  <br> Meu Nome é Isaac e sou desenvolvedor FullStack <br>
+  <br> Meu Nome é Isaac e sou desenvolvedor Back-End <br>
  </abc>
 </h2> 
 <h2 align="left">🔧 Tecnologias e ferramentas que eu uso :</h2>
