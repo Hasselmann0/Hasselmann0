@@ -1,33 +1,39 @@
-### Olá, meu nome é Isaac Hasselmann 👾
+## Olá, eu sou o Isaac Hasselmann 👋
 
-🌱 Desenvolvedor Back-end, e me viro no front :smiley:
+<a href="https://github.com/Hasselmann0">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1500&color=58A6FF&vCenter=true&width=520&height=30&lines=Desenvolvedor+Back-end+%E2%80%A2+C%23+%26+.NET;APIs+%E2%80%A2+MySQL+%E2%80%A2+Docker;Tamb%C3%A9m+construo+interfaces+com+Angular+%26+TypeScript" alt="Typing SVG" />
+</a>
 
-![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=Hasselmann0&layout=compact&size_weight=0.6&count_weight=0.6&theme=dark)
+Desenvolvedor focado em **Back-end**, construindo APIs robustas, modelagem de bancos de dados e ambientes conteinerizados com Docker — com base sólida em **Front-end (Angular & TypeScript)** para entregar soluções de ponta a ponta.
 
-##
+- ⚙️ Foco principal em **C# / .NET**, arquitetura limpa e boas práticas
+- 🐳 Experiência com **Postgres** e **Docker** no dia a dia
+- 🎨 Confortável atuando com **Angular**, **TypeScript** e protótipos no **Figma**
 
-### ⌨️ Tech Stack
+---
 
-<div class="tecnologias" style="display: inline-block"><br>
+### 🛠️ Tech Stack
 
-  ![C#](https://img.shields.io/badge/csharp-%23323330.svg?style=for-the-badge&logo=C#&logoColor=white)
-  ![Angular](https://img.shields.io/badge/angular-%238511FA.svg?style=for-the-badge&logo=angular&logoColor=white)
-  ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-  ![Docker](https://img.shields.io/badge/docker-%2300f.svg?style=for-the-badge&logo=docker&logoColor=white)
-  ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-  ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-  ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-  ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-  ![TypeScript](https://img.shields.io/badge/typescript-%23323330.svg?style=for-the-badge&logo=typescript&logoColor=%23F7DF1E)
-  
-  
-   
-</div>
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=cs,dotnet,py,postgres,docker,angular,ts,js,figma&perline=9" alt="Tech Stack" />
+  </a>
+</p>
 
-##
+---
 
- 
-<div>
- 	<a href="https://www.linkedin.com/in/isaac-hasselmann/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-  
-</div> 
+### 📊 GitHub Analytics
+
+<p align="left">
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Hasselmann0&layout=compact&hide=css,html,scss&langs_count=6&theme=transparent&title_color=58A6FF&text_color=C9D1D9&border_color=30363D" alt="Most Used Languages" />
+</p>
+
+---
+
+### 📫 Contato
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/isaac-hasselmann/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
