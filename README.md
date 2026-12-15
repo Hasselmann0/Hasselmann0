@@ -1,7 +1,7 @@
 ## Olá, eu sou o Isaac Hasselmann 👋
 
 <a href="https://github.com/Hasselmann0">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1500&color=58A6FF&vCenter=true&width=520&height=30&lines=Desenvolvedor+Back-end+%E2%80%A2+C%23+%26+.NET;APIs+%E2%80%A2+MySQL+%E2%80%A2+Docker;Tamb%C3%A9m+construo+interfaces+com+Angular+%26+TypeScript" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1500&color=58A6FF&vCenter=true&width=520&height=30&lines=Desenvolvedor+Back-end+%E2%80%A2+C%23+%26+.NET;APIs+%E2%80%A2+Postgres+%E2%80%A2+Docker;Tamb%C3%A9m+construo+interfaces+com+Angular+%26+TypeScript" alt="Typing SVG" />
 </a>
 
 Desenvolvedor focado em **Back-end**, construindo APIs robustas, modelagem de bancos de dados e ambientes conteinerizados com Docker — com base sólida em **Front-end (Angular & TypeScript)** para entregar soluções de ponta a ponta.
